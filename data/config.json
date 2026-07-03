@@ -1,0 +1,17 @@
+{
+  "questionSource": "mixed",
+  "_questionSource_options": "fixed = only questions from questions.json | mixed = fixedPerQuiz fixed questions + the rest randomly generated",
+  "fixedPerQuiz": 5,
+  "quizLength": 10,
+  "passScore": 10,
+  "practiceHints": true,
+  "numericTolerance": 0.01,
+  "rewards": {
+    "passPoints": 3,
+    "_passPoints": "points for at least minCorrect right answers on a quiz",
+    "perfectPoints": 5,
+    "_perfectPoints": "points for a perfect quiz",
+    "minCorrect": 6,
+    "factCost": 5
+  }
+}

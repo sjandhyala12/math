@@ -1,0 +1,75 @@
+{
+  "note": "Add more facts here — each new object appears on the Rewards page automatically.",
+  "facts": [
+    {
+      "id": "microwave",
+      "title": "How a microwave oven heats food",
+      "summary": "A microwave oven shoots invisible radio waves at your food. Water molecules are like tiny magnets, and the waves make them flip back and forth about 2.5 billion times per second. All that jiggling is friction, and friction makes heat — which is why foods with lots of water heat fastest, and why the plate (which has no water) stays cooler than the food.",
+      "link": "https://simple.wikipedia.org/wiki/Microwave_oven",
+      "linkLabel": "Read more on Simple Wikipedia"
+    },
+    {
+      "id": "refrigerator",
+      "title": "How a refrigerator keeps food cold",
+      "summary": "A fridge doesn't 'make cold' — it moves heat OUT. A special liquid called refrigerant evaporates inside the fridge walls, soaking up heat (the same way sweat evaporating cools your skin). A pump then squeezes the vapor back into a liquid outside the fridge, releasing that heat into your kitchen. That's why the back of a fridge feels warm!",
+      "link": "https://simple.wikipedia.org/wiki/Refrigerator",
+      "linkLabel": "Read more on Simple Wikipedia"
+    },
+    {
+      "id": "toaster",
+      "title": "How a toaster browns bread",
+      "summary": "Inside a toaster are wires made of nichrome, a metal that resists electricity. When current fights through, the wires glow red-hot (about 550°C) and beam infrared radiation at the bread. The heat triggers the 'Maillard reaction' — the same chemistry that browns cookies and steaks — turning the surface golden, crunchy, and extra tasty.",
+      "link": "https://simple.wikipedia.org/wiki/Toaster",
+      "linkLabel": "Read more on Simple Wikipedia"
+    },
+    {
+      "id": "velcro",
+      "title": "How Velcro sticks (thanks to a dog)",
+      "summary": "In 1941 a Swiss engineer, George de Mestral, went hiking and found burrs stuck all over his dog. Under a microscope he saw the burrs were covered in tiny hooks that grabbed onto loops of fur. He copied nature: Velcro is one strip of thousands of mini hooks and one strip of fuzzy loops. Each hook is weak, but thousands together are strong — yet easy to peel apart.",
+      "link": "https://simple.wikipedia.org/wiki/Velcro",
+      "linkLabel": "Read more on Simple Wikipedia"
+    },
+    {
+      "id": "zipper",
+      "title": "How a zipper locks and unlocks",
+      "summary": "A zipper is a row of tiny teeth, each with a bump on top and a hollow underneath. The slider is a Y-shaped wedge: pull it up and it angles the two rows together so each bump snaps into the hollow of the tooth across from it. Pull it down and the wedge pries them apart. Simple machines (wedges!) doing the work, hundreds of times per zip.",
+      "link": "https://simple.wikipedia.org/wiki/Zipper",
+      "linkLabel": "Read more on Simple Wikipedia"
+    },
+    {
+      "id": "ballpoint",
+      "title": "How a ballpoint pen writes",
+      "summary": "The tip of a ballpoint pen holds a tiny metal ball — often less than 1 mm wide — sitting in a socket like a mini paint roller. As you write, the ball rolls, picking up thick, quick-drying ink from the tube on one side and rolling it onto the paper on the other. The ball also acts as a cap, sealing the ink so it doesn't dry out or leak.",
+      "link": "https://simple.wikipedia.org/wiki/Ballpoint_pen",
+      "linkLabel": "Read more on Simple Wikipedia"
+    },
+    {
+      "id": "touchscreen",
+      "title": "How a touchscreen knows where your finger is",
+      "summary": "Your phone screen is coated with an invisible grid that stores a tiny electric charge. Your body conducts electricity, so when your fingertip touches the glass it steals a tiny bit of charge at that exact spot. The phone measures where the charge changed — many times a second — and that's how it tracks taps and swipes. It's also why gloves usually don't work: they block the electricity.",
+      "link": "https://simple.wikipedia.org/wiki/Touchscreen",
+      "linkLabel": "Read more on Simple Wikipedia"
+    },
+    {
+      "id": "soap",
+      "title": "How soap actually cleans",
+      "summary": "A soap molecule has two ends: a head that loves water and a tail that loves oil and grease. The tails burrow into greasy dirt while the heads face outward toward the water. The soap surrounds the grease in tiny bubbles called micelles, ripping it off your hands so water can rinse it away. Soap can even pull apart the outer coats of some germs — which is why hand-washing works so well.",
+      "link": "https://simple.wikipedia.org/wiki/Soap",
+      "linkLabel": "Read more on Simple Wikipedia"
+    },
+    {
+      "id": "thermos",
+      "title": "How a thermos keeps drinks hot AND cold",
+      "summary": "Heat travels three ways: through materials (conduction), through moving air (convection), and as rays (radiation). A thermos is a bottle inside a bottle with a vacuum — empty space — between them. With almost no air there, conduction and convection are nearly impossible, and shiny silvered walls reflect radiation back. The thermos doesn't know 'hot' from 'cold' — it just stops heat from moving in either direction.",
+      "link": "https://simple.wikipedia.org/wiki/Vacuum_flask",
+      "linkLabel": "Read more on Simple Wikipedia"
+    },
+    {
+      "id": "toilet",
+      "title": "How a toilet flushes with no motor",
+      "summary": "A toilet is powered by gravity and a clever bent pipe called a siphon. When you press the handle, the tank dumps water into the bowl fast, filling the S-shaped pipe behind it. Once that pipe runs full, it acts like a straw: the falling water on the far side pulls everything in the bowl along with it until air rushes in with the famous gurgle. The S-bend also traps a plug of clean water that blocks sewer smells.",
+      "link": "https://simple.wikipedia.org/wiki/Flush_toilet",
+      "linkLabel": "Read more on Simple Wikipedia"
+    }
+  ]
+}

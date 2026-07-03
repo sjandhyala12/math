@@ -1,0 +1,484 @@
+{
+  "concept": "probability",
+  "levels": {
+    "1": {
+      "name": "Probability Basics",
+      "questions": [
+        {
+          "id": "p1-f1",
+          "type": "numeric",
+          "prompt": "A bag has 3 red and 5 blue marbles. What is $P(\\text{red})$? Answer as a fraction or decimal.",
+          "answer": 0.375,
+          "answerDisplay": "\\dfrac{3}{8}",
+          "hint": "Probability = favorable outcomes ÷ total outcomes.",
+          "explanation": "There are $3 + 5 = 8$ marbles, 3 of them red: $P(\\text{red}) = \\dfrac{3}{8} = 0.375$."
+        },
+        {
+          "id": "p1-f2",
+          "type": "mc",
+          "prompt": "You roll a fair six-sided die. What is $P(\\text{rolling a }4)$?",
+          "choices": ["$\\dfrac{1}{6}$", "$\\dfrac{1}{4}$", "$\\dfrac{4}{6}$", "$\\dfrac{1}{2}$"],
+          "answer": 0,
+          "hint": "How many faces are there, and how many show a 4?",
+          "explanation": "One favorable face out of six equally likely faces: $P = \\dfrac{1}{6}$."
+        },
+        {
+          "id": "p1-f3",
+          "type": "mc",
+          "prompt": "Which event is CERTAIN when rolling one six-sided die?",
+          "choices": ["Rolling a number less than 7", "Rolling an even number", "Rolling a 6", "Rolling a number greater than 3"],
+          "answer": 0,
+          "hint": "Certain means probability 1 — it always happens.",
+          "explanation": "Every face (1–6) is less than 7, so that event has probability 1. The others can fail."
+        },
+        {
+          "id": "p1-f4",
+          "type": "numeric",
+          "prompt": "A spinner has 8 equal sections numbered 1–8. What is $P(\\text{even number})$? Answer as a fraction or decimal.",
+          "answer": 0.5,
+          "answerDisplay": "\\dfrac{1}{2}",
+          "hint": "Count the even numbers from 1 to 8.",
+          "explanation": "Evens: 2, 4, 6, 8 — that's 4 out of 8, so $P = \\dfrac{4}{8} = \\dfrac{1}{2}$."
+        },
+        {
+          "id": "p1-f5",
+          "type": "mc",
+          "prompt": "An event has probability $0.9$. How should you describe it?",
+          "choices": ["Very likely, but not certain", "Certain", "Unlikely", "Impossible"],
+          "answer": 0,
+          "hint": "Place 0.9 on the scale from 0 (impossible) to 1 (certain).",
+          "explanation": "0.9 is close to 1 but not equal to it — very likely, yet it can still fail 1 time in 10."
+        },
+        {
+          "id": "p1-f6",
+          "type": "numeric",
+          "prompt": "The four letter tiles M, A, T, H are placed in a bag and one is drawn at random. What is $P(\\text{vowel})$? Answer as a fraction or decimal.",
+          "answer": 0.25,
+          "answerDisplay": "\\dfrac{1}{4}",
+          "hint": "How many of the four letters are vowels?",
+          "explanation": "Only A is a vowel: $P = \\dfrac{1}{4} = 0.25$."
+        }
+      ]
+    },
+    "2": {
+      "name": "Complements & 'Or' Events",
+      "questions": [
+        {
+          "id": "p2-f1",
+          "type": "numeric",
+          "prompt": "The chance of rain tomorrow is $0.3$. What is the probability it does NOT rain?",
+          "answer": 0.7,
+          "hint": "An event and its complement add up to 1.",
+          "explanation": "$P(\\text{no rain}) = 1 - 0.3 = 0.7$."
+        },
+        {
+          "id": "p2-f2",
+          "type": "numeric",
+          "prompt": "You roll a die once. What is $P(\\text{not a }6)$? Answer as a fraction or decimal.",
+          "answer": 0.8333,
+          "answerDisplay": "\\dfrac{5}{6}",
+          "hint": "$P(\\text{not }6) = 1 - P(6)$.",
+          "explanation": "$P(6) = \\frac{1}{6}$, so $P(\\text{not }6) = 1 - \\dfrac{1}{6} = \\dfrac{5}{6} \\approx 0.83$."
+        },
+        {
+          "id": "p2-f3",
+          "type": "mc",
+          "prompt": "A bag has 4 red, 3 green, and 5 blue marbles. What is $P(\\text{red or green})$?",
+          "choices": ["$\\dfrac{7}{12}$", "$\\dfrac{4}{12}$", "$\\dfrac{12}{7}$", "$\\dfrac{5}{12}$"],
+          "answer": 0,
+          "hint": "Red and green can't both happen on one draw — add their probabilities.",
+          "explanation": "$P(\\text{red}) + P(\\text{green}) = \\dfrac{4}{12} + \\dfrac{3}{12} = \\dfrac{7}{12}$."
+        },
+        {
+          "id": "p2-f4",
+          "type": "numeric",
+          "prompt": "A spinner has three outcomes: A, B, and C. If $P(A) = 0.2$ and $P(B) = 0.5$, what is $P(C)$?",
+          "answer": 0.3,
+          "hint": "All the probabilities must add up to 1.",
+          "explanation": "$P(C) = 1 - 0.2 - 0.5 = 0.3$."
+        },
+        {
+          "id": "p2-f5",
+          "type": "mc",
+          "prompt": "Which pair of events is MUTUALLY EXCLUSIVE (cannot both happen on one die roll)?",
+          "choices": ["Rolling an even number; rolling an odd number", "Rolling an even number; rolling a 6", "Rolling a number > 2; rolling a 4", "Rolling a multiple of 3; rolling a 6"],
+          "answer": 0,
+          "hint": "Look for a pair with no outcome in common.",
+          "explanation": "No number is both even and odd. The other pairs share outcomes (6 is even, 4 is > 2, 6 is a multiple of 3)."
+        },
+        {
+          "id": "p2-f6",
+          "type": "numeric",
+          "prompt": "Cards numbered 1–10 are shuffled and one is drawn. What is $P(\\text{NOT a multiple of }3)$? Answer as a fraction or decimal.",
+          "answer": 0.7,
+          "answerDisplay": "\\dfrac{7}{10}",
+          "hint": "First count the multiples of 3 between 1 and 10.",
+          "explanation": "Multiples of 3: 3, 6, 9 — three cards. $P(\\text{not}) = 1 - \\dfrac{3}{10} = \\dfrac{7}{10} = 0.7$."
+        }
+      ]
+    },
+    "3": {
+      "name": "Experimental Probability",
+      "questions": [
+        {
+          "id": "p3-f1",
+          "type": "numeric",
+          "prompt": "A coin is flipped 50 times and lands heads 32 times. What is the EXPERIMENTAL probability of heads? Answer as a fraction or decimal.",
+          "answer": 0.64,
+          "answerDisplay": "\\dfrac{32}{50}",
+          "hint": "Experimental probability = times it happened ÷ total trials.",
+          "explanation": "$P = \\dfrac{32}{50} = 0.64$. (The theoretical probability is 0.5 — experiments usually differ a bit.)"
+        },
+        {
+          "id": "p3-f2",
+          "type": "numeric",
+          "prompt": "You roll a fair die 300 times. About how many 6s should you EXPECT?",
+          "answer": 50,
+          "hint": "Multiply the probability by the number of trials.",
+          "explanation": "Expected count $= \\dfrac{1}{6} \\times 300 = 50$."
+        },
+        {
+          "id": "p3-f3",
+          "type": "mc",
+          "prompt": "As you do MORE trials of an experiment, the experimental probability usually…",
+          "choices": ["gets closer to the theoretical probability", "gets further from the theoretical probability", "stays exactly the same", "becomes exactly 0.5"],
+          "answer": 0,
+          "hint": "This is called the law of large numbers.",
+          "explanation": "With more trials, results settle toward the theoretical value — 10 flips can easily give 70% heads, but 10,000 flips will be very close to 50%."
+        },
+        {
+          "id": "p3-f4",
+          "type": "numeric",
+          "prompt": "Of 200 shoppers surveyed, 45 bought fruit. Based on this, what is the probability a random shopper buys fruit? Answer as a fraction or decimal.",
+          "answer": 0.225,
+          "answerDisplay": "\\dfrac{45}{200}",
+          "hint": "Divide the number who bought fruit by the total surveyed.",
+          "explanation": "$P = \\dfrac{45}{200} = 0.225$."
+        },
+        {
+          "id": "p3-f5",
+          "type": "numeric",
+          "prompt": "A factory finds $P(\\text{defective}) = 0.02$. In a batch of 1{,}500 items, about how many defective items should it expect?",
+          "answer": 30,
+          "hint": "Multiply the probability by the batch size.",
+          "explanation": "$0.02 \\times 1500 = 30$ defective items expected."
+        },
+        {
+          "id": "p3-f6",
+          "type": "mc",
+          "prompt": "Four students estimate the probability a tack lands point-up. Whose estimate is most trustworthy?",
+          "choices": ["Dana: 1,000 tosses", "Ali: 10 tosses", "Ben: 25 tosses", "Cy: 100 tosses"],
+          "answer": 0,
+          "hint": "More trials = more reliable estimate.",
+          "explanation": "Dana's 1,000 tosses give the most reliable estimate — experimental probability improves with more trials."
+        }
+      ]
+    },
+    "4": {
+      "name": "Compound Events",
+      "questions": [
+        {
+          "id": "p4-f1",
+          "type": "numeric",
+          "prompt": "You flip two fair coins. What is $P(\\text{both heads})$? Answer as a fraction or decimal.",
+          "answer": 0.25,
+          "answerDisplay": "\\dfrac{1}{4}",
+          "hint": "The flips are independent — multiply the probabilities.",
+          "explanation": "$P = \\dfrac{1}{2} \\times \\dfrac{1}{2} = \\dfrac{1}{4}$. Sample space: HH, HT, TH, TT."
+        },
+        {
+          "id": "p4-f2",
+          "type": "numeric",
+          "prompt": "You flip a coin AND roll a die. What is $P(\\text{heads and a }6)$? Answer as a fraction or decimal.",
+          "answer": 0.0833,
+          "answerDisplay": "\\dfrac{1}{12}",
+          "hint": "Independent events: multiply.",
+          "explanation": "$P = \\dfrac{1}{2} \\times \\dfrac{1}{6} = \\dfrac{1}{12} \\approx 0.083$."
+        },
+        {
+          "id": "p4-f3",
+          "type": "mc",
+          "prompt": "You have 3 shirts and 4 pairs of pants. How many different outfits can you make?",
+          "choices": ["12", "7", "34", "24"],
+          "answer": 0,
+          "hint": "Counting principle: multiply the choices.",
+          "explanation": "$3 \\times 4 = 12$ outfits — each shirt pairs with each of the 4 pants."
+        },
+        {
+          "id": "p4-f4",
+          "type": "numeric",
+          "prompt": "You roll two dice. What is $P(\\text{both show }6)$? Answer as a fraction or decimal.",
+          "answer": 0.0278,
+          "answerDisplay": "\\dfrac{1}{36}",
+          "hint": "Each die is independent.",
+          "explanation": "$P = \\dfrac{1}{6} \\times \\dfrac{1}{6} = \\dfrac{1}{36} \\approx 0.028$."
+        },
+        {
+          "id": "p4-f5",
+          "type": "mc",
+          "prompt": "You flip two coins. What is $P(\\text{exactly one head})$?",
+          "choices": ["$\\dfrac{1}{2}$", "$\\dfrac{1}{4}$", "$\\dfrac{3}{4}$", "$\\dfrac{1}{3}$"],
+          "answer": 0,
+          "hint": "List the sample space: HH, HT, TH, TT.",
+          "explanation": "HT and TH have exactly one head — 2 of the 4 equally likely outcomes: $P = \\dfrac{1}{2}$."
+        },
+        {
+          "id": "p4-f6",
+          "type": "numeric",
+          "prompt": "A spinner lands on red with probability $\\dfrac{1}{3}$. You spin twice. What is $P(\\text{red both times})$? Answer as a fraction or decimal.",
+          "answer": 0.1111,
+          "answerDisplay": "\\dfrac{1}{9}",
+          "hint": "The spins are independent.",
+          "explanation": "$P = \\dfrac{1}{3} \\times \\dfrac{1}{3} = \\dfrac{1}{9} \\approx 0.11$."
+        }
+      ]
+    },
+    "5": {
+      "name": "Dependent Events & Counting",
+      "questions": [
+        {
+          "id": "p5-f1",
+          "type": "numeric",
+          "prompt": "A bag has 3 red and 2 blue marbles. You draw two WITHOUT replacement. What is $P(\\text{both red})$? Answer as a fraction or decimal.",
+          "answer": 0.3,
+          "answerDisplay": "\\dfrac{3}{10}",
+          "hint": "After the first red is taken, the bag changes: 2 red left out of 4.",
+          "explanation": "$P = \\dfrac{3}{5} \\times \\dfrac{2}{4} = \\dfrac{6}{20} = \\dfrac{3}{10} = 0.3$."
+        },
+        {
+          "id": "p5-f2",
+          "type": "numeric",
+          "prompt": "A 4-digit code uses digits 0–9 with NO repeats. How many different codes are possible?",
+          "answer": 5040,
+          "hint": "10 choices, then 9, then 8, then 7.",
+          "explanation": "$10 \\times 9 \\times 8 \\times 7 = 5040$ codes. Each pick removes one option."
+        },
+        {
+          "id": "p5-f3",
+          "type": "mc",
+          "prompt": "Drawing two cards WITHOUT replacement makes the events…",
+          "choices": ["dependent — the first draw changes the second", "independent — the draws don't affect each other", "impossible", "certain"],
+          "answer": 0,
+          "hint": "Does the first draw change what's left?",
+          "explanation": "Removing a card changes the remaining deck, so the second draw's probabilities depend on the first — dependent events."
+        },
+        {
+          "id": "p5-f4",
+          "type": "numeric",
+          "prompt": "A club has 5 girls and 3 boys. Two members are picked at random (no replacement). What is $P(\\text{both girls})$? Answer as a fraction or decimal.",
+          "answer": 0.3571,
+          "answerDisplay": "\\dfrac{5}{14}",
+          "hint": "$\\frac{5}{8}$ for the first pick, then $\\frac{4}{7}$.",
+          "explanation": "$P = \\dfrac{5}{8} \\times \\dfrac{4}{7} = \\dfrac{20}{56} = \\dfrac{5}{14} \\approx 0.357$."
+        },
+        {
+          "id": "p5-f5",
+          "type": "numeric",
+          "prompt": "In how many different orders can 4 books be arranged on a shelf?",
+          "answer": 24,
+          "hint": "4 choices for the first spot, 3 for the next, …",
+          "explanation": "$4 \\times 3 \\times 2 \\times 1 = 24$ arrangements (that's $4!$, \"4 factorial\")."
+        },
+        {
+          "id": "p5-f6",
+          "type": "mc",
+          "prompt": "A bag has 4 red and 4 blue marbles. You draw a red marble and DON'T put it back. What is $P(\\text{red on the second draw})$?",
+          "choices": ["$\\dfrac{3}{7}$", "$\\dfrac{4}{8}$", "$\\dfrac{4}{7}$", "$\\dfrac{3}{8}$"],
+          "answer": 0,
+          "hint": "Update the bag: one red is gone.",
+          "explanation": "After removing a red: 3 red of 7 total remain, so $P = \\dfrac{3}{7}$."
+        }
+      ]
+    },
+    "6": {
+      "name": "Advanced I",
+      "fixedOnly": true,
+      "questions": [
+        {
+          "id": "p6-f1",
+          "type": "numeric",
+          "prompt": "You roll two dice. What is $P(\\text{sum} = 7)$? Answer as a fraction or decimal.",
+          "answer": 0.1667,
+          "answerDisplay": "\\dfrac{1}{6}",
+          "hint": "Count the pairs that sum to 7 out of 36 outcomes.",
+          "explanation": "Pairs: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) — 6 of 36 outcomes: $P = \\dfrac{6}{36} = \\dfrac{1}{6}$. Seven is the most likely sum!"
+        },
+        {
+          "id": "p6-f2",
+          "type": "numeric",
+          "prompt": "You roll two dice. What is $P(\\text{sum} = 10)$? Answer as a fraction or decimal.",
+          "answer": 0.0833,
+          "answerDisplay": "\\dfrac{1}{12}",
+          "hint": "List the pairs: (4,6), (5,5), (6,4).",
+          "explanation": "Three pairs out of 36: $P = \\dfrac{3}{36} = \\dfrac{1}{12}$. Note (4,6) and (6,4) count separately."
+        },
+        {
+          "id": "p6-f3",
+          "type": "numeric",
+          "prompt": "You flip a coin 3 times. What is $P(\\text{at least one head})$? Answer as a fraction or decimal.",
+          "answer": 0.875,
+          "answerDisplay": "\\dfrac{7}{8}",
+          "hint": "\"At least one\" is easiest through the complement: 1 − P(no heads).",
+          "explanation": "$P(\\text{all tails}) = \\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$, so $P(\\text{at least one head}) = 1 - \\frac{1}{8} = \\frac{7}{8}$."
+        },
+        {
+          "id": "p6-f4",
+          "type": "numeric",
+          "prompt": "A bag has 2 red and 3 blue marbles. You draw two without replacement. What is $P(\\text{different colors})$? Answer as a fraction or decimal.",
+          "answer": 0.6,
+          "answerDisplay": "\\dfrac{3}{5}",
+          "hint": "Compute P(both same color) first, then use the complement.",
+          "explanation": "$P(\\text{both red}) = \\frac{2}{5} \\cdot \\frac{1}{4} = \\frac{1}{10}$; $P(\\text{both blue}) = \\frac{3}{5} \\cdot \\frac{2}{4} = \\frac{3}{10}$. Same color: $\\frac{4}{10}$, so different: $\\frac{6}{10} = \\frac{3}{5}$."
+        },
+        {
+          "id": "p6-f5",
+          "type": "mc",
+          "prompt": "A spinner has equal sections 1–4. You spin twice and multiply the results. What is $P(\\text{product is even})$?",
+          "choices": ["$\\dfrac{3}{4}$", "$\\dfrac{1}{2}$", "$\\dfrac{1}{4}$", "$\\dfrac{2}{3}$"],
+          "answer": 0,
+          "hint": "The product is odd only if BOTH spins are odd.",
+          "explanation": "$P(\\text{both odd}) = \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$, so $P(\\text{even product}) = 1 - \\frac{1}{4} = \\frac{3}{4}$."
+        },
+        {
+          "id": "p6-f6",
+          "type": "numeric",
+          "prompt": "A two-digit number (10–99) is chosen at random. What is $P(\\text{divisible by }10)$? Answer as a fraction or decimal.",
+          "answer": 0.1,
+          "answerDisplay": "\\dfrac{1}{10}",
+          "hint": "How many two-digit numbers are there in total? How many end in 0?",
+          "explanation": "There are 90 two-digit numbers; those divisible by 10 are 10, 20, …, 90 — nine of them: $P = \\dfrac{9}{90} = \\dfrac{1}{10}$."
+        },
+        {
+          "id": "p6-f7",
+          "type": "numeric",
+          "prompt": "Two students are chosen at random from 3 boys and 3 girls. What is $P(\\text{one boy and one girl})$? Answer as a fraction or decimal.",
+          "answer": 0.6,
+          "answerDisplay": "\\dfrac{3}{5}",
+          "hint": "Count pairs: there are 15 possible pairs in total.",
+          "explanation": "Total pairs: $\\frac{6 \\times 5}{2} = 15$. Mixed pairs: $3 \\times 3 = 9$. $P = \\dfrac{9}{15} = \\dfrac{3}{5}$."
+        },
+        {
+          "id": "p6-f8",
+          "type": "numeric",
+          "prompt": "A bag has only red and blue marbles, 30 in total, and $P(\\text{red}) = \\dfrac{2}{5}$. How many BLUE marbles are in the bag?",
+          "answer": 18,
+          "hint": "First find how many marbles are red.",
+          "explanation": "Red $= \\frac{2}{5} \\times 30 = 12$, so blue $= 30 - 12 = 18$."
+        },
+        {
+          "id": "p6-f9",
+          "type": "numeric",
+          "prompt": "You roll a die twice. What is $P(\\text{second roll is GREATER than the first})$? Answer as a fraction or decimal.",
+          "answer": 0.4167,
+          "answerDisplay": "\\dfrac{5}{12}",
+          "hint": "Of the 36 outcomes: how many are ties? The rest split evenly between greater and less.",
+          "explanation": "6 outcomes are ties. The remaining 30 split evenly: 15 have the second roll greater. $P = \\dfrac{15}{36} = \\dfrac{5}{12}$."
+        },
+        {
+          "id": "p6-f10",
+          "type": "mc",
+          "prompt": "What is $P(\\text{at least one }6)$ when rolling two dice?",
+          "choices": ["$\\dfrac{11}{36}$", "$\\dfrac{1}{3}$", "$\\dfrac{1}{36}$", "$\\dfrac{12}{36}$"],
+          "answer": 0,
+          "hint": "Complement: $1 - P(\\text{no sixes})$.",
+          "explanation": "$P(\\text{no }6) = \\frac{5}{6} \\times \\frac{5}{6} = \\frac{25}{36}$, so $P(\\text{at least one}) = 1 - \\frac{25}{36} = \\frac{11}{36}$ — not $\\frac{2}{6}$, because (6,6) would be double-counted."
+        }
+      ]
+    },
+    "7": {
+      "name": "Advanced II",
+      "fixedOnly": true,
+      "questions": [
+        {
+          "id": "p7-f1",
+          "type": "numeric",
+          "prompt": "You flip three coins. What is $P(\\text{exactly two heads})$? Answer as a fraction or decimal.",
+          "answer": 0.375,
+          "answerDisplay": "\\dfrac{3}{8}",
+          "hint": "List the 8 outcomes and count those with exactly two H's.",
+          "explanation": "HHT, HTH, THH — 3 of the 8 equally likely outcomes: $P = \\dfrac{3}{8}$."
+        },
+        {
+          "id": "p7-f2",
+          "type": "numeric",
+          "prompt": "You roll two dice. What is $P(\\text{sum divisible by }3)$? Answer as a fraction or decimal.",
+          "answer": 0.3333,
+          "answerDisplay": "\\dfrac{1}{3}",
+          "hint": "Count outcomes with sums 3, 6, 9, and 12.",
+          "explanation": "Sum 3: 2 ways; sum 6: 5; sum 9: 4; sum 12: 1 — total 12 of 36: $P = \\dfrac{12}{36} = \\dfrac{1}{3}$."
+        },
+        {
+          "id": "p7-f3",
+          "type": "numeric",
+          "prompt": "A game pays \\$6 if you draw the ace from 3 cards (and \\$0 otherwise). What is the FAIR price to play, in dollars?",
+          "answer": 2,
+          "hint": "Fair price = expected winnings = payout × probability.",
+          "explanation": "Expected value $= 6 \\times \\dfrac{1}{3} = \\$2$. Paying more than \\$2 loses money on average."
+        },
+        {
+          "id": "p7-f4",
+          "type": "numeric",
+          "prompt": "Tiles numbered 1–5 are in a bag. You draw two without replacement. What is $P(\\text{sum is even})$? Answer as a fraction or decimal.",
+          "answer": 0.4,
+          "answerDisplay": "\\dfrac{2}{5}",
+          "hint": "An even sum needs both odd (3 odd tiles) or both even (2 even tiles).",
+          "explanation": "Both odd: $\\frac{3}{5} \\cdot \\frac{2}{4} = \\frac{3}{10}$. Both even: $\\frac{2}{5} \\cdot \\frac{1}{4} = \\frac{1}{10}$. Total $= \\frac{4}{10} = \\frac{2}{5}$."
+        },
+        {
+          "id": "p7-f5",
+          "type": "mc",
+          "prompt": "A dart lands at a random point on a square board of side 4. A circle of radius 1 is painted at the center. What is $P(\\text{dart lands inside the circle})$?",
+          "choices": ["$\\dfrac{\\pi}{16}$", "$\\dfrac{1}{16}$", "$\\dfrac{\\pi}{4}$", "$\\dfrac{1}{4}$"],
+          "answer": 0,
+          "hint": "Geometric probability = favorable area ÷ total area.",
+          "explanation": "Circle area $= \\pi(1)^2 = \\pi$; square area $= 16$. $P = \\dfrac{\\pi}{16} \\approx 0.196$."
+        },
+        {
+          "id": "p7-f6",
+          "type": "numeric",
+          "prompt": "A 3-digit number (100–999) is chosen at random. What is the probability all three digits are DIFFERENT? Answer as a fraction or decimal.",
+          "answer": 0.72,
+          "answerDisplay": "\\dfrac{18}{25}",
+          "hint": "Count: 9 choices for the first digit, then 9, then 8.",
+          "explanation": "Favorable: $9 \\times 9 \\times 8 = 648$ (first digit can't be 0; second can be anything except the first; third avoids both). Total: 900. $P = \\dfrac{648}{900} = 0.72$."
+        },
+        {
+          "id": "p7-f7",
+          "type": "numeric",
+          "prompt": "A family has two children, and you learn that AT LEAST ONE is a boy. What is the probability BOTH are boys? Answer as a fraction or decimal.",
+          "answer": 0.3333,
+          "answerDisplay": "\\dfrac{1}{3}",
+          "hint": "List the equally likely pairs: BB, BG, GB, GG — then remove the impossible one.",
+          "explanation": "Knowing \"at least one boy\" eliminates GG, leaving BB, BG, GB. Only BB has two boys: $P = \\dfrac{1}{3}$ — famously NOT $\\frac{1}{2}$."
+        },
+        {
+          "id": "p7-f8",
+          "type": "numeric",
+          "prompt": "You roll three dice. What is the probability that all three show DIFFERENT numbers? Answer as a fraction or decimal.",
+          "answer": 0.5556,
+          "answerDisplay": "\\dfrac{5}{9}",
+          "hint": "The first die can be anything. What must the second and third avoid?",
+          "explanation": "$P = \\dfrac{6}{6} \\times \\dfrac{5}{6} \\times \\dfrac{4}{6} = \\dfrac{120}{216} = \\dfrac{5}{9} \\approx 0.56$."
+        },
+        {
+          "id": "p7-f9",
+          "type": "numeric",
+          "prompt": "A point is chosen at random on a number line between 0 and 10. What is the probability it is closer to 3 than to 7? Answer as a fraction or decimal.",
+          "answer": 0.5,
+          "answerDisplay": "\\dfrac{1}{2}",
+          "hint": "Which points are closer to 3? Find the halfway mark between 3 and 7.",
+          "explanation": "The midpoint of 3 and 7 is 5 — everything below 5 is closer to 3. That's the interval $[0, 5)$, half the line: $P = \\dfrac{5}{10} = \\dfrac{1}{2}$."
+        },
+        {
+          "id": "p7-f10",
+          "type": "numeric",
+          "prompt": "The letters A, B, C, D are arranged in a random order. What is the probability that A comes FIRST? Answer as a fraction or decimal.",
+          "answer": 0.25,
+          "answerDisplay": "\\dfrac{1}{4}",
+          "hint": "By symmetry, each letter is equally likely to be first.",
+          "explanation": "Each of the 4 letters is equally likely to land in the first spot: $P = \\dfrac{1}{4}$. (Or count: $6$ favorable of $24$ arrangements.)"
+        }
+      ]
+    }
+  }
+}

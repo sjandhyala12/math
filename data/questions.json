@@ -1,0 +1,794 @@
+{
+  "concept": "ratio-proportion",
+  "levels": {
+    "1": {
+      "name": "Ratio Basics",
+      "questions": [
+        {
+          "id": "r1-f1",
+          "type": "mc",
+          "prompt": "A fruit bowl has 8 apples and 12 oranges. What is the ratio of apples to oranges in simplest form?",
+          "choices": ["$2:3$", "$3:2$", "$8:12$", "$4:6$"],
+          "answer": 0,
+          "hint": "Divide both numbers by their greatest common factor.",
+          "explanation": "The GCF of 8 and 12 is 4. Dividing both: $8 \\div 4 = 2$ and $12 \\div 4 = 3$, so the ratio is $2:3$."
+        },
+        {
+          "id": "r1-f2",
+          "type": "numeric",
+          "prompt": "Fill in the missing value: $3:5 = x:20$",
+          "answer": 12,
+          "hint": "How did 5 become 20? Do the same to 3.",
+          "explanation": "5 was multiplied by 4 to get 20, so multiply 3 by 4 as well: $3 \\times 4 = 12$."
+        },
+        {
+          "id": "r1-f3",
+          "type": "mc",
+          "prompt": "Which ratio is equivalent to $4:6$?",
+          "choices": ["$10:15$", "$8:10$", "$2:4$", "$6:8$"],
+          "answer": 0,
+          "hint": "Simplify each ratio and compare with the simplified form of 4:6.",
+          "explanation": "$4:6$ simplifies to $2:3$. Checking $10:15$: divide both by 5 to get $2:3$. They match."
+        },
+        {
+          "id": "r1-f4",
+          "type": "mc",
+          "prompt": "In a class of 30 students, 18 are girls. What is the ratio of boys to girls?",
+          "choices": ["$2:3$", "$3:2$", "$18:12$", "$3:5$"],
+          "answer": 0,
+          "hint": "First find the number of boys, then simplify boys : girls.",
+          "explanation": "Boys $= 30 - 18 = 12$. The ratio boys to girls is $12:18$, which simplifies (divide by 6) to $2:3$."
+        },
+        {
+          "id": "r1-f5",
+          "type": "numeric",
+          "prompt": "Simplify $24:36$ and give the FIRST number of the simplified ratio.",
+          "answer": 2,
+          "hint": "The GCF of 24 and 36 is 12.",
+          "explanation": "$24 \\div 12 = 2$ and $36 \\div 12 = 3$, so $24:36 = 2:3$. The first number is 2."
+        },
+        {
+          "id": "r1-f6",
+          "type": "mc",
+          "prompt": "A recipe uses flour and sugar in the ratio $5:2$. If you use 10 cups of flour, how much sugar do you need?",
+          "choices": ["4 cups", "5 cups", "7 cups", "25 cups"],
+          "answer": 0,
+          "hint": "Flour was doubled from 5 to 10, so double the sugar too.",
+          "explanation": "$5 \\times 2 = 10$, so multiply the sugar by 2 as well: $2 \\times 2 = 4$ cups."
+        },
+        {
+          "id": "r1-f7",
+          "type": "mc",
+          "prompt": "A bag has 15 red and 25 blue marbles. What is the ratio of red to blue in simplest form?",
+          "choices": ["$3:5$", "$5:3$", "$15:25$", "$3:8$"],
+          "answer": 0,
+          "hint": "The GCF of 15 and 25 is 5.",
+          "explanation": "$15 \\div 5 = 3$ and $25 \\div 5 = 5$, so the ratio is $3:5$."
+        },
+        {
+          "id": "r1-f8",
+          "type": "numeric",
+          "prompt": "Fill in the missing value: $7:9 = 21:x$",
+          "answer": 27,
+          "hint": "How did 7 become 21? Do the same to 9.",
+          "explanation": "7 was multiplied by 3 to get 21, so $x = 9 \\times 3 = 27$."
+        },
+        {
+          "id": "r1-f9",
+          "type": "mc",
+          "prompt": "Which ratio is NOT equivalent to $6:10$?",
+          "choices": ["$9:16$", "$3:5$", "$12:20$", "$18:30$"],
+          "answer": 0,
+          "hint": "Simplify each ratio — three of them match $6:10$.",
+          "explanation": "$6:10$ simplifies to $3:5$. So do $12:20$ and $18:30$. But $9:16$ cannot be simplified to $3:5$, so it is not equivalent."
+        },
+        {
+          "id": "r1-f10",
+          "type": "numeric",
+          "prompt": "A shelter has 4 cats for every 6 dogs. If there are 12 cats, how many dogs are there?",
+          "answer": 18,
+          "hint": "How did 4 become 12? Do the same to 6.",
+          "explanation": "$4 \\times 3 = 12$, so multiply the dogs by 3 too: $6 \\times 3 = 18$ dogs."
+        },
+        {
+          "id": "r1-f11",
+          "type": "mc",
+          "prompt": "A team has 5 wins and 3 losses. What is the ratio of wins to ALL games played?",
+          "choices": ["$5:8$", "$5:3$", "$3:5$", "$3:8$"],
+          "answer": 0,
+          "hint": "This is a part-to-whole ratio — first find the total number of games.",
+          "explanation": "Total games $= 5 + 3 = 8$. Wins to all games is $5:8$. (Careful: $5:3$ is wins to losses.)"
+        },
+        {
+          "id": "r1-f12",
+          "type": "numeric",
+          "prompt": "Simplify $45:60$ and give the SECOND number of the simplified ratio.",
+          "answer": 4,
+          "hint": "The GCF of 45 and 60 is 15.",
+          "explanation": "$45 \\div 15 = 3$ and $60 \\div 15 = 4$, so $45:60 = 3:4$. The second number is 4."
+        }
+      ]
+    },
+    "2": {
+      "name": "Rates & Unit Rates",
+      "questions": [
+        {
+          "id": "r2-f1",
+          "type": "numeric",
+          "prompt": "A car travels 180 miles in 3 hours. What is its speed in miles per hour?",
+          "answer": 60,
+          "hint": "Unit rate = total miles ÷ total hours.",
+          "explanation": "Speed $= \\dfrac{180 \\text{ mi}}{3 \\text{ h}} = 60$ miles per hour."
+        },
+        {
+          "id": "r2-f2",
+          "type": "numeric",
+          "prompt": "6 notebooks cost \\$9. What is the cost of ONE notebook, in dollars?",
+          "answer": 1.5,
+          "hint": "Divide the total cost by the number of notebooks.",
+          "explanation": "Unit price $= \\dfrac{\\$9}{6} = \\$1.50$ per notebook."
+        },
+        {
+          "id": "r2-f3",
+          "type": "mc",
+          "prompt": "Which is the better buy? Brand A: 12 oz for \\$3.60. Brand B: 16 oz for \\$4.00.",
+          "choices": ["Brand B — \\$0.25/oz", "Brand A — \\$0.30/oz", "They cost the same per ounce", "Brand A — \\$0.25/oz"],
+          "answer": 0,
+          "hint": "Find the price per ounce for each brand and compare.",
+          "explanation": "Brand A: $\\$3.60 \\div 12 = \\$0.30$ per oz. Brand B: $\\$4.00 \\div 16 = \\$0.25$ per oz. Brand B is cheaper per ounce."
+        },
+        {
+          "id": "r2-f4",
+          "type": "numeric",
+          "prompt": "A printer prints 45 pages in 5 minutes. At this rate, how many pages does it print in 8 minutes?",
+          "answer": 72,
+          "hint": "Find pages per minute first.",
+          "explanation": "Rate $= 45 \\div 5 = 9$ pages per minute. In 8 minutes: $9 \\times 8 = 72$ pages."
+        },
+        {
+          "id": "r2-f5",
+          "type": "mc",
+          "prompt": "Maya earns \\$54 for 6 hours of babysitting. Which expression gives her hourly rate?",
+          "choices": ["$54 \\div 6$", "$6 \\div 54$", "$54 \\times 6$", "$54 - 6$"],
+          "answer": 0,
+          "hint": "A unit rate is the amount for ONE unit of time.",
+          "explanation": "Hourly rate means dollars per one hour: $\\$54 \\div 6 = \\$9$ per hour."
+        },
+        {
+          "id": "r2-f6",
+          "type": "numeric",
+          "prompt": "A runner completes $\\dfrac{3}{4}$ mile in $\\dfrac{1}{8}$ hour. What is the runner's speed in miles per hour?",
+          "answer": 6,
+          "hint": "Divide the fractions: $\\frac{3}{4} \\div \\frac{1}{8}$.",
+          "explanation": "$\\dfrac{3}{4} \\div \\dfrac{1}{8} = \\dfrac{3}{4} \\times 8 = 6$ miles per hour. Dividing fractions = multiply by the reciprocal."
+        },
+        {
+          "id": "r2-f7",
+          "type": "numeric",
+          "prompt": "Jaden types 240 words in 4 minutes. What is his typing speed in words per minute?",
+          "answer": 60,
+          "hint": "Divide total words by total minutes.",
+          "explanation": "$240 \\div 4 = 60$ words per minute."
+        },
+        {
+          "id": "r2-f8",
+          "type": "numeric",
+          "prompt": "3 pounds of cherries cost \\$10.50. What is the price per pound, in dollars?",
+          "answer": 3.5,
+          "hint": "Divide the total cost by the number of pounds.",
+          "explanation": "$\\$10.50 \\div 3 = \\$3.50$ per pound."
+        },
+        {
+          "id": "r2-f9",
+          "type": "mc",
+          "prompt": "Which is the better buy for granola bars? Pack A: 8 bars for \\$6.00. Pack B: 5 bars for \\$4.00.",
+          "choices": ["Pack A — \\$0.75 per bar", "Pack B — \\$0.80 per bar", "They cost the same per bar", "Pack B — \\$0.75 per bar"],
+          "answer": 0,
+          "hint": "Find the price per bar for each pack.",
+          "explanation": "Pack A: $\\$6.00 \\div 8 = \\$0.75$ per bar. Pack B: $\\$4.00 \\div 5 = \\$0.80$ per bar. Pack A is cheaper per bar."
+        },
+        {
+          "id": "r2-f10",
+          "type": "numeric",
+          "prompt": "A car drives 54 miles using 2.25 gallons of gas. How many miles per gallon does it get?",
+          "answer": 24,
+          "hint": "Divide miles by gallons.",
+          "explanation": "$54 \\div 2.25 = 24$ miles per gallon."
+        },
+        {
+          "id": "r2-f11",
+          "type": "numeric",
+          "prompt": "A hiker walks $\\dfrac{5}{6}$ mile in $\\dfrac{1}{3}$ hour. What is the hiker's speed in miles per hour?",
+          "answer": 2.5,
+          "hint": "Divide: $\\frac{5}{6} \\div \\frac{1}{3}$ = multiply by the reciprocal.",
+          "explanation": "$\\dfrac{5}{6} \\div \\dfrac{1}{3} = \\dfrac{5}{6} \\times 3 = \\dfrac{15}{6} = 2.5$ mph."
+        },
+        {
+          "id": "r2-f12",
+          "type": "mc",
+          "prompt": "Which of these is a UNIT rate?",
+          "choices": ["\\$2.75 per pound", "\\$11 for 4 pounds", "90 miles in 2 hours", "12 eggs for \\$3"],
+          "answer": 0,
+          "hint": "A unit rate compares to exactly ONE unit.",
+          "explanation": "A unit rate has 1 in the denominator — \\$2.75 per (one) pound. The others compare to 4 pounds, 2 hours, and 12 eggs."
+        }
+      ]
+    },
+    "3": {
+      "name": "Solving Proportions",
+      "questions": [
+        {
+          "id": "r3-f1",
+          "type": "numeric",
+          "prompt": "Solve for $x$: $\\dfrac{x}{12} = \\dfrac{3}{4}$",
+          "answer": 9,
+          "hint": "Cross-multiply: $4x = 3 \\times 12$.",
+          "explanation": "Cross-multiplying: $4x = 36$, so $x = 36 \\div 4 = 9$."
+        },
+        {
+          "id": "r3-f2",
+          "type": "numeric",
+          "prompt": "Solve for $n$: $\\dfrac{5}{n} = \\dfrac{20}{28}$",
+          "answer": 7,
+          "hint": "Cross-multiply: $5 \\times 28 = 20n$.",
+          "explanation": "$5 \\times 28 = 140$ and $140 = 20n$, so $n = 140 \\div 20 = 7$."
+        },
+        {
+          "id": "r3-f3",
+          "type": "mc",
+          "prompt": "A recipe for 4 servings needs 3 cups of rice. Which proportion finds the rice $r$ needed for 10 servings?",
+          "choices": ["$\\dfrac{3}{4} = \\dfrac{r}{10}$", "$\\dfrac{4}{3} = \\dfrac{r}{10}$", "$\\dfrac{3}{10} = \\dfrac{r}{4}$", "$\\dfrac{3}{4} = \\dfrac{10}{r}$"],
+          "answer": 0,
+          "hint": "Keep the same units in the same positions: cups over servings on both sides.",
+          "explanation": "Set up cups/servings on both sides: $\\dfrac{3 \\text{ cups}}{4 \\text{ servings}} = \\dfrac{r \\text{ cups}}{10 \\text{ servings}}$. Solving gives $r = 7.5$ cups."
+        },
+        {
+          "id": "r3-f4",
+          "type": "numeric",
+          "prompt": "If 3 pounds of apples cost \\$7.50, how many dollars do 8 pounds cost?",
+          "answer": 20,
+          "hint": "Set up $\\frac{7.50}{3} = \\frac{c}{8}$, or find the price per pound first.",
+          "explanation": "Price per pound $= 7.50 \\div 3 = \\$2.50$. For 8 pounds: $2.50 \\times 8 = \\$20$."
+        },
+        {
+          "id": "r3-f5",
+          "type": "numeric",
+          "prompt": "Solve for $x$: $\\dfrac{x+2}{6} = \\dfrac{5}{3}$",
+          "answer": 8,
+          "hint": "Cross-multiply first: $3(x+2) = 30$.",
+          "explanation": "Cross-multiplying: $3(x+2) = 6 \\times 5 = 30$, so $x + 2 = 10$ and $x = 8$."
+        },
+        {
+          "id": "r3-f6",
+          "type": "mc",
+          "prompt": "Which pair of ratios forms a proportion?",
+          "choices": ["$\\dfrac{6}{9}$ and $\\dfrac{10}{15}$", "$\\dfrac{4}{5}$ and $\\dfrac{5}{4}$", "$\\dfrac{2}{3}$ and $\\dfrac{3}{4}$", "$\\dfrac{7}{8}$ and $\\dfrac{8}{9}$"],
+          "answer": 0,
+          "hint": "Two ratios form a proportion if their cross products are equal.",
+          "explanation": "Check cross products: $6 \\times 15 = 90$ and $9 \\times 10 = 90$. Equal cross products mean $\\frac{6}{9} = \\frac{10}{15}$ (both simplify to $\\frac{2}{3}$)."
+        },
+        {
+          "id": "r3-f7",
+          "type": "numeric",
+          "prompt": "Solve for $x$: $\\dfrac{x}{15} = \\dfrac{8}{5}$",
+          "answer": 24,
+          "hint": "Cross-multiply: $5x = 8 \\times 15$.",
+          "explanation": "$5x = 120$, so $x = 120 \\div 5 = 24$."
+        },
+        {
+          "id": "r3-f8",
+          "type": "numeric",
+          "prompt": "Solve for $n$: $\\dfrac{9}{n} = \\dfrac{12}{20}$",
+          "answer": 15,
+          "hint": "Cross-multiply: $9 \\times 20 = 12n$.",
+          "explanation": "$9 \\times 20 = 180$, so $n = 180 \\div 12 = 15$."
+        },
+        {
+          "id": "r3-f9",
+          "type": "numeric",
+          "prompt": "5 identical shirts cost \\$60. How many dollars do 8 shirts cost?",
+          "answer": 96,
+          "hint": "Find the cost of one shirt first.",
+          "explanation": "One shirt $= 60 \\div 5 = \\$12$. Eight shirts $= 12 \\times 8 = \\$96$."
+        },
+        {
+          "id": "r3-f10",
+          "type": "mc",
+          "prompt": "It rained 2 inches in 5 hours. Which proportion finds the rain $r$ after 12 hours at the same rate?",
+          "choices": ["$\\dfrac{2}{5} = \\dfrac{r}{12}$", "$\\dfrac{5}{2} = \\dfrac{r}{12}$", "$\\dfrac{2}{12} = \\dfrac{r}{5}$", "$\\dfrac{2}{5} = \\dfrac{12}{r}$"],
+          "answer": 0,
+          "hint": "Keep inches over hours on both sides.",
+          "explanation": "Inches over hours: $\\dfrac{2}{5} = \\dfrac{r}{12}$. Solving: $r = 4.8$ inches."
+        },
+        {
+          "id": "r3-f11",
+          "type": "numeric",
+          "prompt": "Solve for $x$: $\\dfrac{x-1}{4} = \\dfrac{9}{6}$",
+          "answer": 7,
+          "hint": "Cross-multiply: $6(x-1) = 36$.",
+          "explanation": "$6(x-1) = 4 \\times 9 = 36$, so $x - 1 = 6$ and $x = 7$."
+        },
+        {
+          "id": "r3-f12",
+          "type": "numeric",
+          "prompt": "A printer prints 150 photos in 6 minutes. How many MINUTES will 275 photos take at the same rate?",
+          "answer": 11,
+          "hint": "Find photos per minute first.",
+          "explanation": "Rate $= 150 \\div 6 = 25$ photos per minute. Time $= 275 \\div 25 = 11$ minutes."
+        }
+      ]
+    },
+    "4": {
+      "name": "Proportional Relationships",
+      "questions": [
+        {
+          "id": "r4-f1",
+          "type": "numeric",
+          "prompt": "In the equation $y = 4.5x$, what is the constant of proportionality?",
+          "answer": 4.5,
+          "hint": "In $y = kx$, the constant of proportionality is $k$.",
+          "explanation": "A proportional relationship has the form $y = kx$. Here $k = 4.5$."
+        },
+        {
+          "id": "r4-f2",
+          "type": "mc",
+          "prompt": "Which table shows a proportional relationship?",
+          "choices": [
+            "$x$: 2, 4, 6 → $y$: 5, 10, 15",
+            "$x$: 1, 2, 3 → $y$: 2, 5, 10",
+            "$x$: 2, 4, 6 → $y$: 4, 6, 8",
+            "$x$: 1, 2, 3 → $y$: 3, 5, 7"
+          ],
+          "answer": 0,
+          "hint": "Check whether $y \\div x$ is the same for every pair.",
+          "explanation": "In the first table $\\frac{5}{2} = \\frac{10}{4} = \\frac{15}{6} = 2.5$ — a constant ratio, so it is proportional. The others have changing ratios."
+        },
+        {
+          "id": "r4-f3",
+          "type": "numeric",
+          "prompt": "$y$ is proportional to $x$, and $y = 21$ when $x = 6$. What is $y$ when $x = 10$?",
+          "answer": 35,
+          "hint": "First find $k = y \\div x$, then use $y = kx$.",
+          "explanation": "$k = 21 \\div 6 = 3.5$. Then $y = 3.5 \\times 10 = 35$."
+        },
+        {
+          "id": "r4-f4",
+          "type": "mc",
+          "prompt": "The graph of a proportional relationship always…",
+          "choices": ["is a straight line through the origin", "is a straight line with any $y$-intercept", "curves upward", "passes through $(1, 0)$"],
+          "answer": 0,
+          "hint": "Think about $y = kx$ when $x = 0$.",
+          "explanation": "Since $y = kx$, when $x = 0$, $y = 0$. So the graph is a straight line through the origin $(0,0)$."
+        },
+        {
+          "id": "r4-f5",
+          "type": "numeric",
+          "prompt": "A shirt costs \\$24. Sales tax is 7.5%. How many dollars is the tax? ",
+          "answer": 1.8,
+          "hint": "7.5% means 7.5 per 100. Multiply $24 \\times 0.075$.",
+          "explanation": "Tax $= 24 \\times 0.075 = \\$1.80$. Percent problems are proportions: $\\frac{\\text{tax}}{24} = \\frac{7.5}{100}$."
+        },
+        {
+          "id": "r4-f6",
+          "type": "numeric",
+          "prompt": "Marco pays \\$3.60 for 3 pounds of bananas. Write the equation $y = kx$ for cost $y$ and pounds $x$. What is $k$?",
+          "answer": 1.2,
+          "hint": "$k$ is the cost of one pound.",
+          "explanation": "$k = 3.60 \\div 3 = 1.20$, so $y = 1.2x$ — each pound costs \\$1.20."
+        },
+        {
+          "id": "r4-f7",
+          "type": "numeric",
+          "prompt": "A proportional relationship passes through the point $(4, 18)$. What is the constant of proportionality $k$?",
+          "answer": 4.5,
+          "hint": "$k = y \\div x$.",
+          "explanation": "$k = \\dfrac{18}{4} = 4.5$, so the equation is $y = 4.5x$."
+        },
+        {
+          "id": "r4-f8",
+          "type": "numeric",
+          "prompt": "If $y = 2.5x$, what is $x$ when $y = 35$?",
+          "answer": 14,
+          "hint": "Divide both sides by 2.5.",
+          "explanation": "$35 = 2.5x$, so $x = 35 \\div 2.5 = 14$."
+        },
+        {
+          "id": "r4-f9",
+          "type": "mc",
+          "prompt": "Which equation shows a proportional relationship between $x$ and $y$?",
+          "choices": ["$y = 3x$", "$y = 3x + 1$", "$y = x^2$", "$y = \\dfrac{5}{x}$"],
+          "answer": 0,
+          "hint": "Proportional relationships have the form $y = kx$ — nothing added, no powers.",
+          "explanation": "Only $y = 3x$ has the form $y = kx$. Adding 1 shifts the line off the origin; $x^2$ and $\\frac{5}{x}$ are not linear."
+        },
+        {
+          "id": "r4-f10",
+          "type": "numeric",
+          "prompt": "A dinner bill is \\$42. How many dollars is a 15% tip?",
+          "answer": 6.3,
+          "hint": "Multiply $42 \\times 0.15$.",
+          "explanation": "Tip $= 42 \\times 0.15 = \\$6.30$."
+        },
+        {
+          "id": "r4-f11",
+          "type": "numeric",
+          "prompt": "$y$ is proportional to $x$. A table shows $y = 12$ when $x = 5$. What is $y$ when $x = 15$?",
+          "answer": 36,
+          "hint": "$x$ was tripled — what happens to $y$?",
+          "explanation": "In a proportional relationship, tripling $x$ triples $y$: $12 \\times 3 = 36$. (Or $k = \\frac{12}{5} = 2.4$ and $2.4 \\times 15 = 36$.)"
+        },
+        {
+          "id": "r4-f12",
+          "type": "mc",
+          "prompt": "A proportional relationship has constant of proportionality $k = 2$. Which point must be on its graph?",
+          "choices": ["$(3, 6)$", "$(6, 3)$", "$(2, 1)$", "$(1, 3)$"],
+          "answer": 0,
+          "hint": "Every point satisfies $y = 2x$.",
+          "explanation": "Check $y = 2x$: for $(3, 6)$, $6 = 2 \\times 3$ ✓. The others fail the equation."
+        }
+      ]
+    },
+    "5": {
+      "name": "Advanced Applications",
+      "questions": [
+        {
+          "id": "r5-f1",
+          "type": "numeric",
+          "prompt": "A map has a scale of 1 inch : 25 miles. Two cities are 3.5 inches apart on the map. How many miles apart are they?",
+          "answer": 87.5,
+          "hint": "Multiply the map distance by the scale factor.",
+          "explanation": "Each inch represents 25 miles, so $3.5 \\times 25 = 87.5$ miles."
+        },
+        {
+          "id": "r5-f2",
+          "type": "numeric",
+          "prompt": "Two triangles are similar. The first has sides 6, 8, 10. The shortest side of the second is 9. What is its LONGEST side?",
+          "answer": 15,
+          "hint": "Find the scale factor from 6 to 9 first.",
+          "explanation": "Scale factor $= 9 \\div 6 = 1.5$. Longest side $= 10 \\times 1.5 = 15$."
+        },
+        {
+          "id": "r5-f3",
+          "type": "numeric",
+          "prompt": "Ali and Ben share \\$63 in the ratio $4:5$. How many dollars does Ben get?",
+          "answer": 35,
+          "hint": "The ratio 4:5 means 9 equal parts in total.",
+          "explanation": "Total parts $= 4 + 5 = 9$. Each part $= 63 \\div 9 = \\$7$. Ben gets $5 \\times 7 = \\$35$."
+        },
+        {
+          "id": "r5-f4",
+          "type": "mc",
+          "prompt": "A photo 4 in wide and 6 in tall is enlarged so the width becomes 10 in. What is the new height?",
+          "choices": ["15 in", "12 in", "14 in", "16 in"],
+          "answer": 0,
+          "hint": "Enlargements keep the width : height ratio the same.",
+          "explanation": "Scale factor $= 10 \\div 4 = 2.5$. New height $= 6 \\times 2.5 = 15$ inches."
+        },
+        {
+          "id": "r5-f5",
+          "type": "numeric",
+          "prompt": "A drink mix uses juice and water in the ratio $2:7$. How many cups of water are needed for 18 cups of the drink in total?",
+          "answer": 14,
+          "hint": "Total parts = 2 + 7 = 9.",
+          "explanation": "Each part $= 18 \\div 9 = 2$ cups. Water $= 7 \\times 2 = 14$ cups."
+        },
+        {
+          "id": "r5-f6",
+          "type": "numeric",
+          "prompt": "A 5 ft tall student casts a 8 ft shadow. At the same time a tree casts a 36 ft shadow. How tall is the tree, in feet?",
+          "answer": 22.5,
+          "hint": "Set up $\\frac{5}{8} = \\frac{h}{36}$.",
+          "explanation": "Same time of day means height/shadow is constant: $\\frac{5}{8} = \\frac{h}{36}$. Cross-multiply: $8h = 180$, so $h = 22.5$ ft."
+        },
+        {
+          "id": "r5-f7",
+          "type": "numeric",
+          "prompt": "A map has a scale of 1 cm : 15 km. Two lakes are 6.4 cm apart on the map. How many kilometers apart are they?",
+          "answer": 96,
+          "hint": "Multiply the map distance by 15.",
+          "explanation": "$6.4 \\times 15 = 96$ km."
+        },
+        {
+          "id": "r5-f8",
+          "type": "numeric",
+          "prompt": "Two rectangles are similar. The first is 3 in wide and 5 in long. The second is 12 in wide. How many inches long is it?",
+          "answer": 20,
+          "hint": "Find the scale factor from 3 to 12.",
+          "explanation": "Scale factor $= 12 \\div 3 = 4$. Length $= 5 \\times 4 = 20$ inches."
+        },
+        {
+          "id": "r5-f9",
+          "type": "numeric",
+          "prompt": "The angles of a triangle are in the ratio $2:3:4$. How many degrees is the LARGEST angle?",
+          "answer": 80,
+          "hint": "The angles of a triangle add to 180°. Total parts: $2+3+4=9$.",
+          "explanation": "Each part $= 180 \\div 9 = 20°$. Largest angle $= 4 \\times 20 = 80°$."
+        },
+        {
+          "id": "r5-f10",
+          "type": "mc",
+          "prompt": "A punch mixes juice and water in the ratio $3:5$. How many cups of JUICE are in 24 cups of punch?",
+          "choices": ["9 cups", "15 cups", "8 cups", "12 cups"],
+          "answer": 0,
+          "hint": "Total parts: $3 + 5 = 8$.",
+          "explanation": "Each part $= 24 \\div 8 = 3$ cups. Juice $= 3 \\times 3 = 9$ cups."
+        },
+        {
+          "id": "r5-f11",
+          "type": "numeric",
+          "prompt": "A 6 ft tall person casts a 9 ft shadow. At the same time, a building casts an 84 ft shadow. How tall is the building, in feet?",
+          "answer": 56,
+          "hint": "Set up $\\frac{6}{9} = \\frac{h}{84}$.",
+          "explanation": "$\\frac{6}{9} = \\frac{h}{84}$. Cross-multiply: $9h = 504$, so $h = 56$ ft."
+        },
+        {
+          "id": "r5-f12",
+          "type": "numeric",
+          "prompt": "A blueprint uses a scale of $\\dfrac{1}{2}$ inch : 3 feet. A wall is 4.5 inches long on the blueprint. How many feet long is the real wall?",
+          "answer": 27,
+          "hint": "How many half-inches fit in 4.5 inches?",
+          "explanation": "$4.5 \\div 0.5 = 9$ half-inch segments, each worth 3 ft: $9 \\times 3 = 27$ feet."
+        }
+      ]
+    },
+    "6": {
+      "name": "Advanced I",
+      "fixedOnly": true,
+      "questions": [
+        {
+          "id": "r6-f1",
+          "type": "numeric",
+          "prompt": "The ratio of boys to girls in a class is $3:4$. After 4 more girls join, the ratio becomes $3:5$. How many boys are in the class?",
+          "answer": 12,
+          "hint": "Let boys $= 3k$ and girls $= 4k$, then write the new ratio as an equation.",
+          "explanation": "Let boys $= 3k$, girls $= 4k$. After 4 girls join: $\\dfrac{3k}{4k+4} = \\dfrac{3}{5}$. Cross-multiply: $15k = 12k + 12$, so $3k = 12$ and $k = 4$. Boys $= 3k = 12$."
+        },
+        {
+          "id": "r6-f2",
+          "type": "numeric",
+          "prompt": "A jar has red and blue marbles in the ratio $2:3$. After 10 red marbles are added, the ratio becomes $4:3$. How many BLUE marbles are in the jar?",
+          "answer": 15,
+          "hint": "Let red $= 2k$ and blue $= 3k$. Only the red count changes.",
+          "explanation": "Let red $= 2k$, blue $= 3k$. Then $\\dfrac{2k+10}{3k} = \\dfrac{4}{3}$. Cross-multiply: $6k + 30 = 12k$, so $k = 5$. Blue $= 3k = 15$."
+        },
+        {
+          "id": "r6-f3",
+          "type": "numeric",
+          "prompt": "3 workers can build 2 walls in 5 days. Working at the same rate, how many days will it take 5 workers to build 10 walls?",
+          "answer": 15,
+          "hint": "Find how many worker-days one wall takes.",
+          "explanation": "Building 2 walls takes $3 \\times 5 = 15$ worker-days, so 1 wall takes 7.5 worker-days. 10 walls need 75 worker-days. With 5 workers: $75 \\div 5 = 15$ days."
+        },
+        {
+          "id": "r6-f4",
+          "type": "numeric",
+          "prompt": "A 20-liter mixture is 40% juice. How many liters of pure juice must be added so the mixture becomes 50% juice?",
+          "answer": 4,
+          "hint": "Adding $x$ liters of juice changes both the juice amount AND the total amount.",
+          "explanation": "Juice now: $20 \\times 0.4 = 8$ L. After adding $x$: $\\dfrac{8+x}{20+x} = \\dfrac{1}{2}$. Cross-multiply: $16 + 2x = 20 + x$, so $x = 4$ liters."
+        },
+        {
+          "id": "r6-f5",
+          "type": "numeric",
+          "prompt": "A car travels at 60 mph for 2 hours, then 40 mph for 3 hours. What is its average speed for the whole trip, in mph?",
+          "answer": 48,
+          "hint": "Average speed = total distance ÷ total time — NOT the average of the two speeds.",
+          "explanation": "Distance $= 60 \\times 2 + 40 \\times 3 = 120 + 120 = 240$ miles. Time $= 5$ hours. Average speed $= 240 \\div 5 = 48$ mph. (Averaging 60 and 40 to get 50 is the classic trap.)"
+        },
+        {
+          "id": "r6-f6",
+          "type": "mc",
+          "prompt": "If $a:b = 3:4$ and $b:c = 2:5$, what is $a:c$?",
+          "choices": ["$3:10$", "$2:5$", "$3:20$", "$4:15$"],
+          "answer": 0,
+          "hint": "Rewrite both ratios so $b$ is the same number in each.",
+          "explanation": "Scale $b:c = 2:5$ by 2 to get $b:c = 4:10$. Now $a:b:c = 3:4:10$, so $a:c = 3:10$."
+        },
+        {
+          "id": "r6-f7",
+          "type": "mc",
+          "prompt": "A rectangle's length is increased by 20% and its width is decreased by 20%. What happens to its area?",
+          "choices": ["Decreases by 4%", "Stays the same", "Increases by 4%", "Decreases by 20%"],
+          "answer": 0,
+          "hint": "Try multiplying the scale factors: $1.2 \\times 0.8$.",
+          "explanation": "New area $= 1.2L \\times 0.8W = 0.96\\,LW$ — that is 96% of the original, a 4% decrease. The +20% and −20% do NOT cancel."
+        },
+        {
+          "id": "r6-f8",
+          "type": "numeric",
+          "prompt": "Gear A has 24 teeth and meshes with gear B, which has 36 teeth. When gear A makes 90 turns, how many turns does gear B make?",
+          "answer": 60,
+          "hint": "Meshed gears pass the same number of teeth: turns × teeth is equal for both.",
+          "explanation": "Teeth passed by A: $24 \\times 90 = 2160$. Gear B passes the same: $2160 \\div 36 = 60$ turns. More teeth ⇒ fewer turns (inverse proportion)."
+        },
+        {
+          "id": "r6-f9",
+          "type": "mc",
+          "prompt": "If 5 machines make 5 widgets in 5 minutes, how long would it take 100 machines to make 100 widgets?",
+          "choices": ["5 minutes", "100 minutes", "1 minute", "20 minutes"],
+          "answer": 0,
+          "hint": "First figure out how long ONE machine takes to make ONE widget.",
+          "explanation": "5 machines make 5 widgets in 5 min ⇒ each machine makes 1 widget in 5 min. So 100 machines make 100 widgets (one each) in the same 5 minutes."
+        },
+        {
+          "id": "r6-f10",
+          "type": "numeric",
+          "prompt": "A map uses a scale of $\\dfrac{3}{4}$ inch $= 12$ miles. Two towns are $2.25$ inches apart on the map. How many miles apart are they?",
+          "answer": 36,
+          "hint": "How many $\\frac{3}{4}$-inch segments fit in 2.25 inches?",
+          "explanation": "$2.25 \\div 0.75 = 3$ segments, each worth 12 miles: $3 \\times 12 = 36$ miles."
+        },
+        {
+          "id": "r6-f11",
+          "type": "numeric",
+          "prompt": "At a fair, the ratio of adults to children is $5:4$, and there are 108 people in total. How many ADULTS are there?",
+          "answer": 60,
+          "hint": "Total parts: $5 + 4 = 9$.",
+          "explanation": "Each part $= 108 \\div 9 = 12$. Adults $= 5 \\times 12 = 60$."
+        },
+        {
+          "id": "r6-f12",
+          "type": "mc",
+          "prompt": "If $x$ is 150% of $y$, what is the ratio $y:x$?",
+          "choices": ["$2:3$", "$3:2$", "$1:2$", "$2:5$"],
+          "answer": 0,
+          "hint": "150% means $x = 1.5y = \\frac{3}{2}y$.",
+          "explanation": "$x = \\dfrac{3}{2}y$ means $x:y = 3:2$, so $y:x = 2:3$."
+        },
+        {
+          "id": "r6-f13",
+          "type": "numeric",
+          "prompt": "6 identical pumps can fill a pool in 8 hours. How many hours would 4 pumps take?",
+          "answer": 12,
+          "hint": "Fewer pumps → more time. The product pumps × hours stays constant.",
+          "explanation": "Total work $= 6 \\times 8 = 48$ pump-hours. With 4 pumps: $48 \\div 4 = 12$ hours. This is inverse proportion."
+        },
+        {
+          "id": "r6-f14",
+          "type": "numeric",
+          "prompt": "In a school, the ratio of 7th to 8th graders is $5:6$, and the ratio of 8th to 9th graders is $4:3$. If there are 90 ninth graders, how many 7th graders are there?",
+          "answer": 100,
+          "hint": "Work backwards: find the 8th graders from the 9th graders first.",
+          "explanation": "8th : 9th $= 4:3$, so 8th graders $= 90 \\times \\frac{4}{3} = 120$. 7th : 8th $= 5:6$, so 7th graders $= 120 \\times \\frac{5}{6} = 100$."
+        },
+        {
+          "id": "r6-f15",
+          "type": "numeric",
+          "prompt": "A store buys a jacket for \\$50, marks the price up 40%, then runs a 25%-off sale. What is the sale price, in dollars?",
+          "answer": 52.5,
+          "hint": "Apply the changes one at a time: $\\times 1.4$, then $\\times 0.75$.",
+          "explanation": "Marked price $= 50 \\times 1.4 = \\$70$. Sale price $= 70 \\times 0.75 = \\$52.50$."
+        }
+      ]
+    },
+    "7": {
+      "name": "Advanced II",
+      "fixedOnly": true,
+      "questions": [
+        {
+          "id": "r7-f1",
+          "type": "mc",
+          "prompt": "If $(2x - y):(x + y) = 2:3$, what is $x:y$?",
+          "choices": ["$5:4$", "$4:5$", "$2:3$", "$5:2$"],
+          "answer": 0,
+          "hint": "Write the ratio as $\\frac{2x-y}{x+y} = \\frac{2}{3}$ and cross-multiply.",
+          "explanation": "$3(2x - y) = 2(x + y)$ gives $6x - 3y = 2x + 2y$, so $4x = 5y$ and $\\dfrac{x}{y} = \\dfrac{5}{4}$, i.e. $x:y = 5:4$."
+        },
+        {
+          "id": "r7-f2",
+          "type": "numeric",
+          "prompt": "A boat travels 24 km upstream in 3 hours and returns the same 24 km downstream in 2 hours. What is the speed of the current, in km/h?",
+          "answer": 2,
+          "hint": "Upstream speed = boat − current; downstream speed = boat + current.",
+          "explanation": "Upstream: $24 \\div 3 = 8$ km/h. Downstream: $24 \\div 2 = 12$ km/h. The current is half the difference: $(12 - 8) \\div 2 = 2$ km/h."
+        },
+        {
+          "id": "r7-f3",
+          "type": "numeric",
+          "prompt": "Pipe A fills a tank in 6 hours, pipe B fills it in 4 hours, and a drain empties it in 12 hours. With all three open, how many hours does it take to fill the tank?",
+          "answer": 3,
+          "hint": "Add the rates per hour: $\\frac{1}{6} + \\frac{1}{4} - \\frac{1}{12}$.",
+          "explanation": "Combined rate $= \\dfrac{1}{6} + \\dfrac{1}{4} - \\dfrac{1}{12} = \\dfrac{2 + 3 - 1}{12} = \\dfrac{4}{12} = \\dfrac{1}{3}$ tank per hour, so it takes 3 hours."
+        },
+        {
+          "id": "r7-f4",
+          "type": "numeric",
+          "prompt": "A jar has red and green marbles in the ratio $5:3$. If 10 red marbles are removed, the ratio becomes $5:4$. How many red marbles were in the jar ORIGINALLY?",
+          "answer": 40,
+          "hint": "Let red $= 5k$, green $= 3k$; only red changes.",
+          "explanation": "$\\dfrac{5k - 10}{3k} = \\dfrac{5}{4}$. Cross-multiply: $20k - 40 = 15k$, so $5k = 40$ — which is exactly the original number of red marbles: 40. (Check: $30:24 = 5:4$ ✓)"
+        },
+        {
+          "id": "r7-f5",
+          "type": "numeric",
+          "prompt": "Two similar triangles have corresponding sides in the ratio $2:3$. The smaller triangle has area 24 cm². What is the area of the larger triangle, in cm²?",
+          "answer": 54,
+          "hint": "Areas of similar figures scale by the SQUARE of the side ratio.",
+          "explanation": "Side ratio $2:3$ ⇒ area ratio $2^2:3^2 = 4:9$. Larger area $= 24 \\times \\dfrac{9}{4} = 54$ cm²."
+        },
+        {
+          "id": "r7-f6",
+          "type": "numeric",
+          "prompt": "A price is increased by 25%. By what percent must the new price be decreased to return to the original price?",
+          "answer": 20,
+          "hint": "If the original is 100, the new price is 125. What percent of 125 is the drop back to 100?",
+          "explanation": "Original 100 → 125. To return: drop of 25 out of 125, which is $\\dfrac{25}{125} = 20\\%$. Percent changes are measured from the CURRENT value, so +25% and −20% undo each other."
+        },
+        {
+          "id": "r7-f7",
+          "type": "numeric",
+          "prompt": "Walking at 4 mph, Ella arrives at school 5 minutes late. Walking at 5 mph, she arrives 4 minutes early. How many miles is her walk to school?",
+          "answer": 3,
+          "hint": "The time difference between the two speeds is 9 minutes $= \\frac{9}{60}$ hour.",
+          "explanation": "Let $d$ be the distance. $\\dfrac{d}{4} - \\dfrac{d}{5} = \\dfrac{9}{60}$. The left side is $\\dfrac{d}{20}$, so $\\dfrac{d}{20} = \\dfrac{3}{20}$ and $d = 3$ miles."
+        },
+        {
+          "id": "r7-f8",
+          "type": "numeric",
+          "prompt": "Two numbers are in the ratio $3:5$. If 9 is added to each, the ratio becomes $3:4$. What is the LARGER of the original numbers?",
+          "answer": 15,
+          "hint": "Let the numbers be $3k$ and $5k$, then set up $\\frac{3k+9}{5k+9} = \\frac{3}{4}$.",
+          "explanation": "$4(3k + 9) = 3(5k + 9)$ gives $12k + 36 = 15k + 27$, so $3k = 9$ and $k = 3$. The numbers are 9 and 15; the larger is 15. (Check: $18:24 = 3:4$ ✓)"
+        },
+        {
+          "id": "r7-f9",
+          "type": "numeric",
+          "prompt": "$y$ varies inversely with the SQUARE of $x$, and $y = 8$ when $x = 3$. What is $y$ when $x = 6$?",
+          "answer": 2,
+          "hint": "Inverse square variation: $y = \\dfrac{k}{x^2}$. Find $k$ first.",
+          "explanation": "$k = y \\cdot x^2 = 8 \\times 9 = 72$, so $y = \\dfrac{72}{x^2}$. At $x = 6$: $y = \\dfrac{72}{36} = 2$. Doubling $x$ divides $y$ by 4."
+        },
+        {
+          "id": "r7-f10",
+          "type": "mc",
+          "prompt": "A shopkeeper blends tea costing \\$6/kg with tea costing \\$10/kg so the blend is worth exactly \\$7.50/kg. In what ratio (cheap : expensive) should the teas be mixed?",
+          "choices": ["$5:3$", "$3:5$", "$2:1$", "$3:2$"],
+          "answer": 0,
+          "hint": "The cheap tea gains \\$1.50/kg in the blend; the expensive tea loses \\$2.50/kg. The totals must balance.",
+          "explanation": "Each kg of cheap tea is \\$1.50 under the blend price; each kg of expensive tea is \\$2.50 over. To balance: cheap : expensive $= 2.50 : 1.50 = 5:3$. (Check: $\\frac{5 \\cdot 6 + 3 \\cdot 10}{8} = \\frac{60}{8} = 7.50$ ✓)"
+        },
+        {
+          "id": "r7-f11",
+          "type": "numeric",
+          "prompt": "Two numbers have a sum of 84 and are in the ratio $3:11$. What is their DIFFERENCE?",
+          "answer": 48,
+          "hint": "Total parts: $3 + 11 = 14$. The difference is $11 - 3 = 8$ parts.",
+          "explanation": "Each part $= 84 \\div 14 = 6$. Difference $= (11 - 3) \\times 6 = 48$."
+        },
+        {
+          "id": "r7-f12",
+          "type": "numeric",
+          "prompt": "Working alone, Ava paints a room in 4 hours and Ben paints it in 6 hours. Working together, how many hours do they take?",
+          "answer": 2.4,
+          "hint": "Add their rates: $\\frac{1}{4} + \\frac{1}{6}$ of the room per hour.",
+          "explanation": "Combined rate $= \\dfrac{1}{4} + \\dfrac{1}{6} = \\dfrac{3+2}{12} = \\dfrac{5}{12}$ room/hour. Time $= \\dfrac{12}{5} = 2.4$ hours."
+        },
+        {
+          "id": "r7-f13",
+          "type": "numeric",
+          "prompt": "A train passes a signal pole in 8 seconds and passes completely through a 400 m platform in 28 seconds, at constant speed. How many meters long is the train?",
+          "answer": 160,
+          "hint": "Passing the pole covers the train's length $L$; passing the platform covers $L + 400$.",
+          "explanation": "Speed is the same both times: $\\dfrac{L}{8} = \\dfrac{L + 400}{28}$. Cross-multiply: $28L = 8L + 3200$, so $20L = 3200$ and $L = 160$ m."
+        },
+        {
+          "id": "r7-f14",
+          "type": "mc",
+          "prompt": "If $a:b = 2:3$, $b:c = 4:5$, and $c:d = 6:7$, what is $a:d$?",
+          "choices": ["$16:35$", "$2:7$", "$8:15$", "$4:7$"],
+          "answer": 0,
+          "hint": "Chain the ratios: $\\frac{a}{d} = \\frac{a}{b} \\cdot \\frac{b}{c} \\cdot \\frac{c}{d}$.",
+          "explanation": "$\\dfrac{a}{d} = \\dfrac{2}{3} \\times \\dfrac{4}{5} \\times \\dfrac{6}{7} = \\dfrac{48}{105} = \\dfrac{16}{35}$, so $a:d = 16:35$."
+        },
+        {
+          "id": "r7-f15",
+          "type": "numeric",
+          "prompt": "A cyclist rides the first half of a trip (by distance) at 12 mph and the second half at 24 mph. What is the average speed for the whole trip, in mph?",
+          "answer": 16,
+          "hint": "Pick a convenient distance (say 24 miles each half) and compute total distance ÷ total time.",
+          "explanation": "Say each half is 24 mi: times are $24 \\div 12 = 2$ h and $24 \\div 24 = 1$ h. Average $= \\dfrac{48}{3} = 16$ mph — not 18, because more TIME is spent at the slower speed."
+        }
+      ]
+    }
+  }
+}
